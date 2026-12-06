@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ualikhan Shokan — Computer Science Student</title>
+  <meta name="description" content="Portfolio of Ualikhan Shokan, Computer Science / Software Engineering student at KBTU. Software development, machine learning and cybersecurity projects.">
+  <meta name="author" content="Ualikhan Shokan">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ualikhan Shokan — Portfolio">
+  <meta property="og:description" content="Computer Science / Software Engineering student at KBTU. Software development, machine learning, cybersecurity.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>US</text></svg>">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body class="bg-white text-slate-800 antialiased" style="font-family:'Inter',system-ui,sans-serif;">
+
+  <a href="#main" class="skip-link" data-i18n="skipLink">Skip to main content</a>
+
+  <!-- Sticky navigation -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <nav class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between" aria-label="Main navigation">
+      <a href="#hero" class="font-semibold text-slate-900 tracking-tight" data-i18n="navBrand">Ualikhan Shokan</a>
+
+      <div class="hidden md:flex items-center gap-6">
+        <ul class="flex items-center gap-5 text-sm text-slate-600">
+          <li><a href="#education" class="nav-link hover:text-slate-900 transition-colors" data-i18n="navEducation">Education</a></li>
+          <li><a href="#coursework" class="nav-link hover:text-slate-900 transition-colors" data-i18n="navCoursework">Coursework</a></li>
+          <li><a href="#projects" class="nav-link hover:text-slate-900 transition-colors" data-i18n="navProjects">Projects</a></li>
+          <li><a href="#beyond" class="nav-link hover:text-slate-900 transition-colors" data-i18n="navBeyond">Beyond Code</a></li>
+          <li><a href="#contact" class="nav-link hover:text-slate-900 transition-colors" data-i18n="navContact">Contact</a></li>
+        </ul>
+        <div id="lang-switcher" class="flex items-center gap-0.5 border border-slate-200 rounded-md p-0.5 text-sm" role="group" aria-label="Language selection">
+          <button type="button" lang="en" data-lang="en" class="lang-btn" aria-pressed="true">EN</button>
+          <button type="button" lang="ru" data-lang="ru" class="lang-btn" aria-pressed="false">РУ</button>
+          <button type="button" lang="kk" data-lang="kk" class="lang-btn" aria-pressed="false">ҚАЗ</button>
+        </div>
+      </div>
+
+      <button id="menu-toggle" type="button" class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-slate-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-slate-300" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg id="icon-open" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="icon-close" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="md:hidden hidden border-t border-slate-200 bg-white">
+      <ul class="px-4 py-3 space-y-1 text-slate-700">
+        <li><a href="#education" class="mobile-link block px-3 py-2 rounded-md hover:bg-slate-100" data-i18n="navEducation">Education</a></li>
+        <li><a href="#coursework" class="mobile-link block px-3 py-2 rounded-md hover:bg-slate-100" data-i18n="navCoursework">Coursework</a></li>
+        <li><a href="#projects" class="mobile-link block px-3 py-2 rounded-md hover:bg-slate-100" data-i18n="navProjects">Projects</a></li>
+        <li><a href="#beyond" class="mobile-link block px-3 py-2 rounded-md hover:bg-slate-100" data-i18n="navBeyond">Beyond Code</a></li>
+        <li><a href="#contact" class="mobile-link block px-3 py-2 rounded-md hover:bg-slate-100" data-i18n="navContact">Contact</a></li>
+        <li class="pt-2 pb-1">
+          <div class="flex items-center gap-0.5 border border-slate-200 rounded-md p-0.5 text-sm w-max" role="group" aria-label="Language selection">
+            <button type="button" lang="en" data-lang="en" class="lang-btn" aria-pressed="true">EN</button>
+            <button type="button" lang="ru" data-lang="ru" class="lang-btn" aria-pressed="false">РУ</button>
+            <button type="button" lang="kk" data-lang="kk" class="lang-btn" aria-pressed="false">ҚАЗ</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section id="hero" class="max-w-4xl mx-auto px-4 sm:px-6 pt-20 pb-16">
+      <p class="text-sm font-medium text-emerald-700 tracking-wide uppercase mb-3" data-i18n="heroGreeting">Hello, I'm</p>
+      <h1 class="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight" data-i18n="heroName">Ualikhan Shokan</h1>
+      <p class="mt-3 text-lg sm:text-xl text-slate-600" data-i18n="heroTagline">Computer Science / Software Engineering student at KBTU</p>
+      <p class="mt-6 max-w-2xl leading-relaxed text-slate-600" data-i18n="heroBio">I'm a Bachelor's student at the Kazakh-British Technical University in Almaty, focused on software development, machine learning, and cybersecurity. I enjoy building practical systems end to end — from backend APIs and databases to data pipelines — and understanding how to make them secure.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#projects" class="inline-flex items-center px-5 py-2.5 rounded-md bg-slate-900 text-white text-sm font-medium hover:bg-slate-700 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2" data-i18n="heroCtaProjects">View projects</a>
+        <a href="https://github.com/Shokxn" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-slate-300 text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2">
+          <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844a9.59 9.59 0 012.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </section>
+
+    <hr class="border-slate-200 max-w-4xl mx-auto">
+
+    <!-- Education -->
+    <section id="education" aria-labelledby="education-heading" class="max-w-4xl mx-auto px-4 sm:px-6 py-16 scroll-mt-20">
+      <h2 id="education-heading" class="text-2xl font-semibold text-slate-900 tracking-tight mb-6" data-i18n="educationTitle">Education</h2>
+      <div class="space-y-6">
+        <article class="border border-slate-200 rounded-lg p-5 hover:border-slate-300 hover:shadow-sm transition-all">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold text-slate-900" data-i18n="eduKbtuTitle">Kazakh-British Technical University (KBTU)</h3>
+            <span class="text-sm text-slate-500" data-i18n="eduKbtuPeriod">Almaty — current</span>
+          </div>
+          <p class="mt-1 text-slate-600" data-i18n="eduKbtuDetail">Bachelor's student, Information Systems. Focus on software engineering, machine learning fundamentals, and information security.</p>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-5 hover:border-slate-300 hover:shadow-sm transition-all">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold text-slate-900" data-i18n="eduSchoolTitle">High School</h3>
+            <span class="text-sm text-slate-500" data-i18n="eduSchoolPeriod">Graduated</span>
+          </div>
+          <p class="mt-1 text-slate-600" data-i18n="eduSchoolDetail">Graduated from high school with a strong foundation in mathematics and natural sciences.</p>
+        </article>
+      </div>
+    </section>
+
+    <hr class="border-slate-200 max-w-4xl mx-auto">
+
+    <!-- Coursework -->
+    <section id="coursework" aria-labelledby="coursework-heading" class="max-w-4xl mx-auto px-4 sm:px-6 py-16 scroll-mt-20">
+      <h2 id="coursework-heading" class="text-2xl font-semibold text-slate-900 tracking-tight mb-6" data-i18n="courseworkTitle">Completed Subjects &amp; Learning Portfolio</h2>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <article class="border border-slate-200 rounded-lg p-5 hover:border-slate-300 hover:shadow-sm transition-all">
+          <h3 class="font-semibold text-slate-900" data-i18n="cwSeTitle">Software Engineering</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="cwSeDetail">Agile practices, UML modeling, requirements analysis, full-stack web development, and Git workflows for team collaboration.</p>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-5 hover:border-slate-300 hover:shadow-sm transition-all">
+          <h3 class="font-semibold text-slate-900" data-i18n="cwMlTitle">Introduction to Machine Learning</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="cwMlDetail">Probability distributions, data preprocessing, and feature scaling with MinMax, Standard, and Robust methods.</p>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-5 hover:border-slate-300 hover:shadow-sm transition-all">
+          <h3 class="font-semibold text-slate-900" data-i18n="cwSecTitle">Cybersecurity Essentials (Cisco NetAcad)</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="cwSecDetail">Network defense, threat intelligence, vulnerability assessment, and digital forensics fundamentals.</p>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-5 hover:border-slate-300 hover:shadow-sm transition-all">
+          <h3 class="font-semibold text-slate-900" data-i18n="cwFrTitle">French Language</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed" data-i18n="cwFrDetail">Academic coursework and communication practice as a second foreign language.</p>
+        </article>
+      </div>
+    </section>
+
+    <hr class="border-slate-200 max-w-4xl mx-auto">
+
+    <!-- Projects -->
+    <section id="projects" aria-labelledby="projects-heading" class="max-w-4xl mx-auto px-4 sm:px-6 py-16 scroll-mt-20">
+      <h2 id="projects-heading" class="text-2xl font-semibold text-slate-900 tracking-tight mb-6" data-i18n="projectsTitle">Projects &amp; Technical Skills</h2>
+      <div class="grid gap-5 sm:grid-cols-2">
+        <article class="border border-slate-200 rounded-lg p-5 hover:border-slate-300 hover:shadow-sm transition-all flex flex-col">
+          <h3 class="font-semibold text-slate-900" data-i18n="projCampusTitle">Smart Campus Room Availability Checker</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed grow" data-i18n="projCampusDetail">Web application showing which campus rooms are free right now. Built with React, TypeScript, Tailwind CSS, and Vitest. Led duration validation logic and the team's pull-request workflow.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="badge">React</span><span class="badge">TypeScript</span><span class="badge">Tailwind CSS</span><span class="badge">Vitest</span>
+          </div>
+        </article>
+        <article class="border border-slate-200 rounded-lg p-5 hover:border-slate-300 hover:shadow-sm transition-all flex flex-col">
+          <h3 class="font-semibold text-slate-900" data-i18n="projGymTitle">Gym Booking System</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed grow" data-i18n="projGymDetail">Backend and database module for a gym membership system. Built with Node.js, Express, and PostgreSQL. Implemented membership expiry tracking and a visit-balance calculation API.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="badge">Node.js</span><span class="badge">Express</span><span class="badge">PostgreSQL</span>
+          </div>
+        </article>
+      </div>
+      <h3 class="mt-8 mb-3 text-sm font-semibold uppercase tracking-wide text-slate-500" data-i18n="stackTitle">Tech Stack</h3>
+      <ul class="flex flex-wrap gap-2" aria-label="Tech stack">
+        <li class="badge">HTML/CSS</li>
+        <li class="badge">JavaScript / TypeScript</li>
+        <li class="badge">Python</li>
+        <li class="badge">PostgreSQL</li>
+        <li class="badge">Git / GitHub</li>
+        <li class="badge">Linux / VirtualBox</li>
+      </ul>
+    </section>
+
+    <hr class="border-slate-200 max-w-4xl mx-auto">
+
+    <!-- Beyond code -->
+    <section id="beyond" aria-labelledby="beyond-heading" class="max-w-4xl mx-auto px-4 sm:px-6 py-16 scroll-mt-20">
+      <h2 id="beyond-heading" class="text-2xl font-semibold text-slate-900 tracking-tight mb-6" data-i18n="beyondTitle">Beyond Code</h2>
+      <div class="grid gap-6 sm:grid-cols-2">
+        <div>
+          <h3 class="text-sm font-semibold uppercase tracking-wide text-slate-500 mb-3" data-i18n="hobbiesTitle">Hobbies &amp; Achievements</h3>
+          <ul class="space-y-2 text-slate-600 text-sm leading-relaxed">
+            <li class="flex gap-2"><span class="text-emerald-600 mt-0.5" aria-hidden="true">—</span><span data-i18n="hobbySwimming">Swimming — regular training for discipline and endurance.</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600 mt-0.5" aria-hidden="true">—</span><span data-i18n="hobbyGaming">Competitive tactical gaming, including CS2 demo analysis.</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600 mt-0.5" aria-hidden="true">—</span><span data-i18n="hobbyLangs">Learning foreign languages, currently French.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold uppercase tracking-wide text-slate-500 mb-3" data-i18n="plansTitle">Future Plans</h3>
+          <ul class="space-y-2 text-slate-600 text-sm leading-relaxed">
+            <li class="flex gap-2"><span class="text-emerald-600 mt-0.5" aria-hidden="true">→</span><span data-i18n="planBackend">Building scalable backend and AI-integrated systems.</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600 mt-0.5" aria-hidden="true">→</span><span data-i18n="planOss">Contributing to open-source software.</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600 mt-0.5" aria-hidden="true">→</span><span data-i18n="planCareer">Growing into advanced engineering roles.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-slate-200 max-w-4xl mx-auto">
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contact-heading" class="max-w-4xl mx-auto px-4 sm:px-6 py-16 scroll-mt-20">
+      <h2 id="contact-heading" class="text-2xl font-semibold text-slate-900 tracking-tight mb-3" data-i18n="contactTitle">Contact</h2>
+      <p class="text-slate-600 max-w-2xl" data-i18n="contactIntro">The easiest way to reach me is GitHub. You can also send a short message through the form below — it is validated in your browser and no personal phone number or address is published on this site.</p>
+      <div class="mt-8 grid gap-8 sm:grid-cols-5">
+        <div class="sm:col-span-2">
+          <a href="https://github.com/Shokxn" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md border border-slate-300 text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844a9.59 9.59 0 012.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            <span data-i18n="contactGithubLabel">Visit my GitHub</span>
+          </a>
+        </div>
+        <form id="contact-form" class="sm:col-span-3 space-y-4" novalidate aria-describedby="form-status">
+          <div>
+            <label for="cf-name" class="block text-sm font-medium text-slate-700 mb-1" data-i18n="formName">Name</label>
+            <input type="text" id="cf-name" name="name" class="form-input" data-i18n-placeholder="formNamePlaceholder" placeholder="Your name" aria-required="true">
+            <p class="error-msg hidden mt-1 text-sm text-red-600" id="cf-name-error" role="alert"></p>
+          </div>
+          <div>
+            <label for="cf-email" class="block text-sm font-medium text-slate-700 mb-1" data-i18n="formEmail">Email</label>
+            <input type="email" id="cf-email" name="email" class="form-input" data-i18n-placeholder="formEmailPlaceholder" placeholder="you@example.com" aria-required="true">
+            <p class="error-msg hidden mt-1 text-sm text-red-600" id="cf-email-error" role="alert"></p>
+          </div>
+          <div>
+            <label for="cf-message" class="block text-sm font-medium text-slate-700 mb-1" data-i18n="formMessage">Message</label>
+            <textarea id="cf-message" name="message" rows="4" class="form-input resize-y" data-i18n-placeholder="formMessagePlaceholder" placeholder="A few words..." aria-required="true"></textarea>
+            <p class="error-msg hidden mt-1 text-sm text-red-600" id="cf-message-error" role="alert"></p>
+          </div>
+          <div id="form-status" aria-live="polite"></div>
+          <button type="submit" class="inline-flex items-center px-5 py-2.5 rounded-md bg-slate-900 text-white text-sm font-medium hover:bg-slate-700 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2" data-i18n="formSubmit">Send message</button>
+        </form>
+      </div>
+      <p class="mt-8 text-xs text-slate-500 leading-relaxed max-w-2xl border-t border-slate-200 pt-4">
+        <strong data-i18n="privacyTitle">Privacy statement.</strong>
+        <span data-i18n="privacyText">This site does not use tracking cookies or analytics. The only thing stored on your device is your chosen interface language, saved in your browser's localStorage.</span>
+      </p>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
+      <p data-i18n="footerName">Ualikhan Shokan</p>
+      <p><span data-i18n="footerBuilt">Built with plain HTML, CSS and JavaScript.</span></p>
+    </div>
+  </footer>
+
+  <script src="translations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
