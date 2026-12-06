@@ -1,0 +1,24 @@
+flowchart TB
+    subgraph Client ["Client Browser (Desktop & Mobile)"]
+        HTML["index.html<br/>(Semantic Markup & ARIA)"]
+        CSS["styles.css + Tailwind CDN<br/>(Responsive Layout & Styling)"]
+        JS["app.js<br/>(State, Language Switcher, Form Validation)"]
+        DICT["translations.js<br/>(EN / RU / KK Dictionary)"]
+        LS[("localStorage<br/>(Language Preference)")]
+
+        HTML --> CSS
+        HTML --> JS
+        JS --> DICT
+        JS <--> LS
+    end
+
+    subgraph Hosting ["InfinityFree Static Hosting (HTTPS)"]
+        HTDOCS["/htdocs Root Directory"]
+    end
+
+    subgraph External ["External Resources"]
+        GH["GitHub Profile<br/>(github.com/Shokxn)"]
+    end
+
+    Hosting -- "Serves static assets over HTTPS" --> Client
+    HTML -- "External outbound link" --> GH

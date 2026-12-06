@@ -1,0 +1,33 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as index.html (DOM)
+    participant App as app.js
+    participant i18n as translations.js
+    participant Storage as Browser localStorage
+
+    Visitor->>UI: Opens https://shokan24b032094.freedev.app
+    UI->>App: DOMContentLoaded
+    App->>Storage: getItem("preferredLang")
+    alt Saved language exists
+        Storage-->>App: Returns "kk" / "ru" / "en"
+    else No saved preference
+        App->>App: Default to "en"
+    end
+    App->>i18n: Fetch translation dictionary
+    i18n-->>App: Return strings
+    App->>UI: Update text nodes & <html lang="...">
+
+    Visitor->>UI: Clicks "ҚАЗ" button
+    UI->>App: switchLanguage("kk")
+    App->>i18n: Get Kazakh strings
+    App->>UI: Render Kazakh content
+    App->>Storage: setItem("preferredLang", "kk")
+
+    Visitor->>UI: Submits Contact Form
+    UI->>App: handleFormSubmit(event)
+    App->>App: Validate Name, Email, Message
+    alt Valid input
+        App->>UI: Show localized success feedback
+    else Invalid input
+        App->>UI: Show localized validation error
+    end
